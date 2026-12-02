@@ -9,7 +9,7 @@ import os, hashlib
 CACHE = os.environ.get("GTA_CACHE", "/tmp/gta6_cache")
 os.makedirs(CACHE, exist_ok=True)
 
-def get(url, tries=3):
+def get(url, tries=2):
     """GET con cache su disco (riprendibile), pausa cortese e niente retry sui 404."""
     fp = f"{CACHE}/{hashlib.md5(url.encode()).hexdigest()}.html"
     if os.path.exists(fp):
@@ -18,14 +18,14 @@ def get(url, tries=3):
     for i in range(tries):
         try:
             time.sleep(0.6)
-            t = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read().decode("utf8", "replace")
+            t = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15).read().decode("utf8", "replace")
             open(fp, "w", encoding="utf8").write(t)
             return t
         except urllib.error.HTTPError as e:
             if e.code == 404: raise
-            err = e; time.sleep(5 * (i + 1))
+            err = e; time.sleep(2)
         except Exception as e:
-            err = e; time.sleep(5 * (i + 1))
+            err = e; time.sleep(2)
     raise err
 
 def slugs():
@@ -65,8 +65,11 @@ def parse(slug):
 
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else "."
-    seen = set(slugs()); print(len(seen), "slugs iniziali", flush=True)
-    seen |= links(get(f"{B}/gta-6/vehicles/"))
+    seen = set()
+    for p in ["/gta-6/vehicles/", "/it/gta-6/veicoli/"] + [f"/it/gta-6/veicoli/migliori-veicoli/?class={c}" for c in "boats coupes motorcycles muscle off-road pickups sedans sports super suvs vans".split()] + [f"/gta-6/vehicles/best-{c}/" for c in "boats helicopters motorcycles planes sports-cars".split()]:
+        try: seen |= links(get(B + p))
+        except Exception as e: print("seed fail", p, e, flush=True)
+    print(len(seen), "slugs iniziali (solo link reali)", flush=True)
     todo, rows, bad = sorted(seen), {}, {}
     with ThreadPoolExecutor(2) as ex:
         while todo:
