@@ -53,13 +53,12 @@ def parse(slug):
     r["name"] = clean(m.group(1)) if m else ""
     for m in re.finditer(r'<li class="field-entry ([^"]*)">(.*?)</li>', h, re.S):
         cls, body = m.group(1).split()[0], m.group(2)
-        lab = re.search(r'<div class="field-label">(.*?)</div>', body, re.S)
-        val = re.search(r'<div class="field-value">(.*?)</div>', body, re.S)
+        lab = re.search(r'<(?:div|span) class="field-label">(.*?)</(?:div|span)>', body, re.S)
         if cls == "rating-asphalt":
             r["rating_asphalt"] = clean(body); continue
         if lab:
-            key = cls.replace("-", "_")
-            r[key] = clean(val.group(1)) if val else clean(re.sub(r'<div class="field-label">.*?</div>', "", body, flags=re.S))
+            rest = body[lab.end():]
+            r[cls.replace("-", "_")] = clean(rest)
     r["_links"] = sorted(found)
     return r
 
@@ -70,7 +69,8 @@ if __name__ == "__main__":
         try: seen |= links(get(B + p))
         except Exception as e: print("seed fail", p, e, flush=True)
     print(len(seen), "slugs iniziali (solo link reali)", flush=True)
-    todo, rows, bad = sorted(seen), {}, {}
+    prev = json.load(open(f"{out}/failed.json")) if os.path.exists(f"{out}/failed.json") else {}
+    todo, rows, bad = sorted(seen - set(prev)), {}, dict(prev); seen |= set(prev)
     with ThreadPoolExecutor(2) as ex:
         while todo:
             batch, todo = todo, []
