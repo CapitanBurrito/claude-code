@@ -1,16 +1,31 @@
 #!/usr/bin/env python3
 """Scrape GTA 6 vehicles + stats from gtabase.com -> vehicles.json / vehicles.csv"""
-import re, json, csv, sys, time, html, urllib.request
+import urllib.error, re, json, csv, sys, time, html, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 B = "https://www.gtabase.com"
 UA = {"User-Agent": "Mozilla/5.0"}
 
-def get(url, tries=4):
+import os, hashlib
+CACHE = os.environ.get("GTA_CACHE", "/tmp/gta6_cache")
+os.makedirs(CACHE, exist_ok=True)
+
+def get(url, tries=3):
+    """GET con cache su disco (riprendibile), pausa cortese e niente retry sui 404."""
+    fp = f"{CACHE}/{hashlib.md5(url.encode()).hexdigest()}.html"
+    if os.path.exists(fp):
+        return open(fp, encoding="utf8").read()
+    err = None
     for i in range(tries):
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read().decode("utf8", "replace")
+            time.sleep(0.6)
+            t = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read().decode("utf8", "replace")
+            open(fp, "w", encoding="utf8").write(t)
+            return t
+        except urllib.error.HTTPError as e:
+            if e.code == 404: raise
+            err = e; time.sleep(5 * (i + 1))
         except Exception as e:
-            err = e; time.sleep(2 * (i + 1))
+            err = e; time.sleep(5 * (i + 1))
     raise err
 
 def slugs():
@@ -53,7 +68,7 @@ if __name__ == "__main__":
     seen = set(slugs()); print(len(seen), "slugs iniziali", flush=True)
     seen |= links(get(f"{B}/gta-6/vehicles/"))
     todo, rows, bad = sorted(seen), {}, {}
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(2) as ex:
         while todo:
             batch, todo = todo, []
             def safe(s):
