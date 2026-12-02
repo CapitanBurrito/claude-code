@@ -23,9 +23,16 @@ def clean(s):
     s = html.unescape(re.sub(r"\s*\|[\s|]*", " ", s)).strip()
     return s
 
+SKIP = {"comparison", "migliori-veicoli"}
+LINK = re.compile(r'/(?:it/)?gta-6/(?:vehicles|veicoli)/([a-z0-9][a-z0-9\-]+)["?#]')
+
+def links(h):
+    return {s for s in LINK.findall(h) if s not in SKIP and not s.startswith("best-")}
+
 def parse(slug):
     url = f"{B}/gta-6/vehicles/{slug}"
     h = get(url)
+    found = links(h)
     r = {"slug": slug, "url": url}
     m = re.search(r"<h1>(.*?)</h1>", h, re.S)
     r["name"] = clean(m.group(1)) if m else ""
@@ -38,15 +45,27 @@ def parse(slug):
         if lab:
             key = cls.replace("-", "_")
             r[key] = clean(val.group(1)) if val else clean(re.sub(r'<div class="field-label">.*?</div>', "", body, flags=re.S))
+    r["_links"] = sorted(found)
     return r
 
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else "."
-    sl = slugs(); print(len(sl), "slugs")
-    def safe(s):
-        try: return parse(s)
-        except Exception as e: print("FAIL", s, e); return {"slug": s, "error": str(e)}
-    with ThreadPoolExecutor(4) as ex: rows = list(ex.map(safe, sl))
+    seen = set(slugs()); print(len(seen), "slugs iniziali", flush=True)
+    seen |= links(get(f"{B}/gta-6/vehicles/"))
+    todo, rows, bad = sorted(seen), {}, {}
+    with ThreadPoolExecutor(4) as ex:
+        while todo:
+            batch, todo = todo, []
+            def safe(s):
+                try: return s, parse(s), None
+                except Exception as e: return s, None, str(e)
+            for s, r, e in ex.map(safe, batch):
+                if r is None: bad[s] = e; print("FAIL", s, e[:60], flush=True); continue
+                rows[s] = r
+                for n in r.pop("_links"):
+                    if n not in seen: seen.add(n); todo.append(n)
+                if len(rows) % 25 == 0: print(len(rows), "schede, in coda", len(todo), flush=True)
+    rows = [rows[k] for k in sorted(rows)]
     json.dump(rows, open(f"{out}/vehicles.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
     cols = []
     for r in rows:
@@ -54,4 +73,5 @@ if __name__ == "__main__":
             if k not in cols: cols.append(k)
     with open(f"{out}/vehicles.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, cols); w.writeheader(); w.writerows(rows)
-    print("ok", len(rows), "errors", sum('error' in r for r in rows))
+    json.dump(bad, open(f"{out}/failed.json", "w"), indent=1)
+    print("ok", len(rows), "falliti", len(bad), flush=True)
