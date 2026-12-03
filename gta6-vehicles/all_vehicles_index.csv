@@ -1,0 +1,600 @@
+﻿option_id,name,in_dataset
+015a,015A,yes
+020,020,no
+300-h,300-H,yes
+drafter-8f,8F Drafter,no
+acid-youga,Acid Youga,yes
+aerobike,Aerobike,no
+ahol-blista,Ahol Blista,yes
+air-ambulance-maverick,Air Ambulance Maverick,yes
+airboat-09,Airboat 09,no
+airboat-09-police,Airboat 09 Police,yes
+brute-airport-bus,Airport Bus,no
+hvy-airtug,Airtug,no
+akane,Akane,yes
+aleutian,Aleutian,no
+allander,Allander,no
+allander-taxi,Allander Taxi,yes
+allegiance-dorado,Allegiance Dorado,yes
+alpha-bison,Alpha Bison,yes
+alvino-v1,Alvino V1,no
+ambergris-torlan,Ambergris Torlan,yes
+brute-ambulance,Ambulance,no
+ambulance-90s,Ambulance '90s,yes
+amloco,Amloco,no
+anarchist-dominator,Anarchist Dominator,yes
+andrew-nodes-thrax,Andrew Node's Thrax,yes
+animus,Animus,no
+apc,APC,yes
+aphid,Aphid,yes
+zion,Apoc,yes
+apocalypse-stallion,Apocalypse Stallion,yes
+applesauce-bobcat,Applesauce Bobcat,yes
+arcturus-93,Arcturus '93,no
+asterope-gz,Asterope GZ,no
+astron,Astron,yes
+atlantic-volatus,Atlantic Volatus,yes
+audacity-sanchez,AudaCity Sanchez,yes
+audacity-sandking,AudaCity Sandking,yes
+avalanche-supervolito,Avalanche Supervolito,yes
+lcc-avarus,Avarus,yes
+axanthic-transgressor,Axanthic Transgressor,yes
+azalea-street-blazer,Azalea Street Blazer,yes
+azure,Azure,yes
+b3000-excavator,B3000 Excavator,no
+baller,Baller,yes
+baller-st-d,Baller ST-D,no
+bandito-77,Bandito '77,yes
+bravado-banshee,Banshee,yes
+bareback-cypher,Bareback Cypher,yes
+battler-picador,Battler Picador,yes
+beach-candy-bobcat,Beach Candy Bobcat,yes
+beast-chino,Beast Chino,yes
+beer-buggy-bandito,Beer Buggy Bandito,yes
+beer-monster-marshall,Beer Monster Marshall,yes
+beer-nuts-yosemite,Beer Nuts Yosemite,yes
+benson-97,Benson '97,yes
+berserker-sanchez,Berserker Sanchez,yes
+biff,Biff,no
+big-cat-furia,Big Cat Furia,yes
+big-game-airboat,Big Game Airboat,yes
+big-shot-baller-std,Big Shot Baller-STD,yes
+bravado-bison,Bison,yes
+bison-ii,Bison 1800,no
+bison-1800-police,Bison 1800 Police,no
+bison-3800,Bison 3800,no
+bison-900-95,Bison 900 '95,no
+bison-900-lifted-95,Bison 900 '95 Monster,no
+bison-900-police-95,Bison 900 Police '95,yes
+black-dragon-mallard,Black Dragon Mallard,yes
+black-dragon-maverick,Black Dragon Maverick,yes
+black-moth-kamacho,Black Moth Kamacho,yes
+black-widow-emerus,Black Widow Emerus,yes
+blade-500,Blade 500,no
+blast,Blast,yes
+blazin-phoenix,Blazin' Phoenix,yes
+blazing-mallard,Blazing Mallard,yes
+blimp,Blimp,yes
+blista-85,Blista '85,yes
+blood-fever-sovereign,Blood Fever Sovereign,yes
+blood-moon-bandito,Blood Moon Bandito,yes
+bloodbath-phoenix,Bloodbath Phoenix,yes
+bloodless-jugular,Bloodless Jugular,yes
+blue-drake-penumbra,Blue Drake Penumbra,yes
+blue-silk-walton,Blue Silk Walton,yes
+bmx,BMX,yes
+bobcat-500-55,Bobcat 500 '55,yes
+bobcat-xl-84,Bobcat XL '84,yes
+bogan,Bogan,no
+bogskimmer-sea-sparrow,Bogskimmer Sea Sparrow,yes
+boomazoom,Boomazoom,yes
+booty-bang-cavalcade,Booty Bang Cavalcade,yes
+booty-bang-nimbus,Booty Bang Nimbus,yes
+booty-fcr-1000,Booty FCR 1000,yes
+born-free-deviant,Born Free Deviant,yes
+bourbon-windsor,Bourbon Windsor,yes
+boxville,Boxville,yes
+brets-rebel,Bret's Rebel,yes
+brigade,Brigade,yes
+brimstone-golfer,Brimstone Golfer,yes
+broken-oak-bobcat,Broken Oak Bobcat,yes
+bubblegum-growler,Bubblegum Growler,yes
+buccaneer-65,Buccaneer '65,yes
+buffalo-07,Buffalo '07,yes
+buffalo-stx,Buffalo '19,yes
+buffalo-police-cruiser,Buffalo Police Cruiser,yes
+buffalo-pursuit-19,Buffalo Pursuit '19,yes
+bugstars-burrito,Bugstars Burrito,yes
+bulldozer,Bulldozer,no
+bullion-gauntlet,Bullion Gauntlet,yes
+burning-cypher,Burning Cypher,yes
+burnished-alvino,Burnished Alvino,yes
+burrito-98,Burrito '98,yes
+bus,Bus,yes
+busted-cheater-rebel,Busted Cheater Rebel,yes
+buttermilk-comet-retro,Buttermilk Comet Retro,yes
+buzzard,Buzzard,no
+caddy,Caddy,yes
+caddy-82,Caddy '82,no
+caliente-picador,Caliente Picador,yes
+camo-caddy,Camo Caddy,yes
+candyman-scorcher,Candyman Scorcher,yes
+caracara-4x4,Caracara 4x4,yes
+nagasaki-carbon-rs,Carbon RS,yes
+grotti-carbonizzare,Carbonizzare,yes
+cargobob,Cargobob,yes
+cavalcade-xl,Cavalcade XL,no
+cb69,CB69,yes
+celebration-caddy,Celebration Caddy,yes
+cellerica-caddy,Cellerica Caddy,yes
+cellerica-shamal,Cellerica Shamal,yes
+cereza-manana,Cereza Manana,yes
+chameleon-elegy,Chameleon Elegy,yes
+charred-toros,Charred Toros,yes
+chavos-xs,Chavos XS,no
+grotti-cheetah-classic,Cheetah '95,yes
+cheetah-1010,Cheetah 1010,yes
+cherry-bomb-chino,Cherry Bomb Chino,yes
+cherry-popper-boxville,Cherry Popper Boxville,yes
+cheshire-rebel,Cheshire Rebel,yes
+chino-65,Chino '65,yes
+chrome-street-blazer,Chrome Street Blazer,yes
+circles-of-hell-youga,Circles of Hell Youga,yes
+citrus-ganado,Citrus Ganado,yes
+clarion,Clarion,no
+class-act-comet,Class Act Comet,yes
+cliffhanger-72,Cliffhanger '72,no
+clipper-ii,Clipper II,no
+cold-case-l35p,Cold Case L35P,yes
+comet-88,Comet '88,yes
+comet-s2,Comet S2,yes
+como,Como,no
+vapid-contender,Contender,yes
+copperheads-gauntlet,Copperheads Gauntlet,yes
+invetero-coquette,Coquette,yes
+coquette-64,Coquette '64,no
+coquette-d10,Coquette D10,yes
+coquette-d10-pursuit,Coquette D10 Pursuit,yes
+cotton-candy-devanity,Cotton Candy Devanity,yes
+cousin-carlos-akane,Cousin Carlo's Akane,yes
+cr5013,CR5013,yes
+crake,Crake,yes
+crake-police,Crake Police,yes
+crawler-82,Crawler '82,no
+cretacean,Cretacean,yes
+cruiser,Cruiser,yes
+crushed-velvet-double-t,Crushed Velvet Double-T,yes
+crusher,Crusher,yes
+cuban-hermes,Cuban Hermes,yes
+cultist-nightblade,Cultist Nightblade,yes
+cultivator-sandking,Cultivator Sandking,yes
+cypher,Cypher,yes
+d7700,D7700,no
+dantes-vitello,Dante's Vitello,yes
+darkling-dominator,Darkling Dominator,yes
+brute-dashound,Dashound,yes
+devanity-59,DeVanity '59,no
+deviant-72,Deviant '72,no
+devils-rope-gauntlet,Devil's Rope Gauntlet,yes
+diamond-jubilee,Diamond Jubilee,yes
+dibnah,Dibnah,yes
+dirt-rocket-zombie-bobber,Dirt Rocket Zombie Bobber,yes
+diy-chavos,DIY Chavos,yes
+mammoth-dodo,Dodo,yes
+dogfight-fcr,Dogfight FCR,yes
+dolce-vita-rsx,Dolce Vita RSX,yes
+vapid-dominator,Dominator,yes
+dominator-65,Dominator '65,no
+dominator-asp,Dominator ASP,yes
+dominator-buggy-67,Dominator Buggy '67,no
+dominator-gt,Dominator GT,no
+donk-boomazoom,Donk Boomazoom,yes
+donk-caddy,Donk Caddy,yes
+donk-verus,Donk Verus,yes
+dorado,Dorado,yes
+dot-matrix-dibnah,Dot Matrix Dibnah,yes
+dinka-double-t,Double-T,yes
+dr-sheehans-airboat,Dr Sheehan's Airboat,yes
+dragon-gate-furia,Dragon Gate Furia,yes
+dragonfly-volatus,Dragonfly Volatus,yes
+drifter-elegy,Drifter Elegy,yes
+driveshaft-banshee,DriveShaft Banshee,yes
+driveshaft-devanity,DriveShaft Devanity,yes
+driveshaft-gauntlet,DriveShaft Gauntlet,yes
+driveshaft-hustler,DriveShaft Hustler,yes
+driveshaft-journey,DriveShaft Journey,yes
+driveshaft-marshall,DriveShaft Marshall,yes
+driveshaft-sovereign,DriveShaft Sovereign,yes
+driveshaft-youga,DriveShaft Youga,yes
+benefactor-dubsta,Dubsta,yes
+dump,Dump,yes
+western-company-duster,Duster,yes
+dwnplys-schutzen,DWNPLY's Schutzen,yes
+annis-elegy-retro-custom,Elegy '90,yes
+elven-queen-youga,Elven Queen Youga,yes
+emancipator-stallion,Emancipator Stallion,yes
+emerald-zombie-bobber,Emerald Zombie Bobber,yes
+emerus,Emerus,yes
+emilios-lectro,Emilio's Lectro,yes
+emperor-85,Emperor '85,yes
+endurance-mamba-gt,Endurance Mamba GT,yes
+enduro-72,Enduro '72,no
+enforcer-coquette,Enforcer Coquette,yes
+erode,Erode,yes
+erotic-journey,Erotic Journey,yes
+esskey,Esskey,yes
+fan-e,Fan-E,no
+fatstaks-dubsta,Fatstaks Dubsta,yes
+fcr-1000,FCR 1000,yes
+feroci-98,Feroci '98,yes
+fieldmaster-99,Fieldmaster '99,no
+final-chapter-avarus,Final Chapter Avarus,yes
+finns-reclaimer,Finns Reclaimer,yes
+firebug-dominator,Firebug Dominator,yes
+fishing-boat,Fishing Boat,no
+flamingo-bobcat,Flamingo Bobcat,yes
+flamingo-pelican,Flamingo/Pelican,no
+flatdeck,Flatdeck,no
+flipside-enduro,Flipside Enduro,yes
+flower-child-woodland,Flower Child Woodland,yes
+flower-powered-rancher,Flower Powered Rancher,yes
+fortune,Fortune,yes
+fr36,FR36,no
+freddies-dubsta,Freddie's Dubsta,yes
+freight-train,Freight Train,no
+fruit-outlet-walton,Fruit Outlet Walton,yes
+furia,Furia,yes
+furrow-tc-2350,Furrow TC 2350,yes
+futo-85,Futo '85,yes
+ganado,Ganado '70,no
+garda,Garda,no
+gator-shack-bison,Gator Shack Bison,yes
+gauntlet-custom-69,Gauntlet Custom '69,yes
+gauntlet-hellfire,Gauntlet Hellfire,yes
+gauntlet-interceptor,Gauntlet Interceptor,yes
+gentrifier-comet,Gentrifier Comet,yes
+getaway-grouse,Getaway Grouse,yes
+ghost-cruiser,Ghost Cruiser,yes
+ghosts-exposed-parkland,Ghosts Exposed Parkland,yes
+gilded-dubsta,Gilded Dubsta,yes
+gilf-windsor,GILF Windsor,yes
+glacier-erode,Glacier Erode,yes
+glamor-caddy,Glamor Caddy,yes
+glitterbomb-apoc,Glitterbomb APOC,yes
+gold-rope-infernus,Gold Rope Infernus,yes
+gold-rush-tempesta,Gold Rush Tempesta,yes
+gold-scarab-windsor,Gold Scarab Windsor,yes
+golfer-32,Golfer '32,yes
+gradys-slamvan,Grady's Slamvan,yes
+declasse-granger,Granger,yes
+granger-3600lx,Granger 3600LX,yes
+granger-police,Granger Police,no
+granger-taxi,Granger Taxi,no
+gravekeeper-walton,Gravekeeper Walton,yes
+gresley-xt,Gresley XT,no
+greta,Greta,no
+grouse-92,Grouse '92,no
+growler,Growler,yes
+guardian-tx2,Guardian TX2,yes
+gunrunner-kamacho,Gunrunner Kamacho,yes
+jobuilt-hauler,Hauler,no
+hellion-95,Hellion '95,yes
+hellraiser-avarus,Hellraiser Avarus,yes
+hemming,Hemming,yes
+henshaw-rhode,Henshaw Rhode,yes
+hermes-50,Hermes '50,yes
+highwayman-sanchez,Highwayman Sanchez,yes
+hitachi-metrorail,Hitachi Metrorail,no
+holdout-sungrazer,Holdout Sungrazer,yes
+honeycomb-emerus,Honeycomb Emerus,yes
+hornet-growler,Hornet Growler,yes
+hung-carbon-rs,Hung Carbon RS,yes
+hustler-32,Hustler '32,no
+hydroblast,Hydroblast,yes
+immortal-bmx,Immortal BMX,yes
+impaler-20,Impaler '20,no
+impaler-lx,Impaler '80,no
+impaler-sz-95,Impaler SZ '95,no
+independence-boomazoom,Independence Boomazoom,yes
+pegassi-infernus-classic,Infernus '96,no
+injection-73,Injection '73,no
+interdimensional-youga,Interdimensional Youga,yes
+karin-intruder,Intruder,yes
+iota,Iota,no
+itali-rsx,Itali RSX,no
+jackals-caracara,Jackals Caracara,yes
+jackals-sanchez,Jackals Sanchez,yes
+journey-78,Journey '78,no
+jubilee,Jubilee,yes
+jugular,Jugular,yes
+kamacho,Kamacho,yes
+kayak,Kayak,no
+kds-sfb-1000,KD's SFB 1000,yes
+kinetic-dominator,Kinetic Dominator,yes
+king-of-swing-youga,King of Swing Youga,yes
+kit-car,Kit Car,yes
+kowaachobee-airboat,Kowaachobee Airboat,yes
+kyles-mallard,Kyle's Mallard,yes
+l20s,L20S,yes
+contender-24s,L35P,yes
+l35p-police,L35P Police,no
+lacewing-maverick,Lacewing Maverick,yes
+lagoon-schafter,Lagoon Schafter,yes
+landstalker-xl,Landstalker XL,yes
+landstalker-xl-police,Landstalker XL Police,no
+lasso-90,Lasso '90,no
+principe-lectro,Lectro,yes
+hvy-forklift,Lifta,no
+lipgloss-vitello,Lipgloss Vitello,yes
+lombike,Lombike,no
+love-buggy-outlaw,Love Buggy Outlaw,yes
+love-fist-shamal,Love Fist Shamal,yes
+love-fist-youga,Love Fist Youga,yes
+ford-taurus,Lowline,no
+lowline-police,Lowline Police,yes
+lowrider-boomazoom,Lowrider Boomazoom,yes
+lowrider-caddy,Lowrider Caddy,yes
+lurssen-73m-coral-ocean,Lurssen 73m Coral Ocean,no
+lustrous-toros,Lustrous Toros,yes
+magma-cliffhanger,Magma Cliffhanger,yes
+malibu-zombie-bobber,Malibu Zombie Bobber,yes
+mallard,Mallard,yes
+mamba-gt-64,Mamba GT '64,no
+jobuilt-mammatus,Mammatus,yes
+manana-77,Manana '77,no
+maibatsu-manchez,Manchez,yes
+dinka-marquis,Marquis,no
+marshall,Marshall,yes
+marthas-vamos,Martha's Vamos,yes
+buckingham-maverick,Maverick,yes
+mb2-10,MB2-10,yes
+memorial-sanchez,Memorial Sanchez,yes
+canis-mesa,Mesa,no
+meteor-duster,Meteor Duster,yes
+metromule,Metromule,yes
+midnight-sun-avarus,Midnight Sun Avarus,yes
+midsummer-erode,Midsummer Erode,yes
+millionaire-bmx,Millionaire BMX,yes
+mojito-tempesta,Mojito Tempesta,yes
+monarch-avarus,Monarch Avarus,yes
+monster-futo,Monster Futo,yes
+ford-explorer-6th-gen,Montagne,no
+montagne-pickup,Montagne Pickup,no
+montagne-pickup-lifeguard,Montagne Pickup (Lifeguard),no
+montagne-police,Montagne Police,no
+montagne-xl,Montagne XL,no
+moocher-83,Moocher '83,no
+mosaic-dibnah,Mosaic Dibnah,yes
+moses-sultan,Moses' Sultan,yes
+mountain-yosemite,Mountain Yosemite,yes
+muckspreader-bandito,Muckspreader Bandito,yes
+mud-crasher-rancher,Mud Crasher Rancher,yes
+maibatsu-mule,Mule,yes
+murica-dominator,Murica Dominator,yes
+myways-manchez,MyWays Manchez,yes
+nancys-crawler,Nancy's Crawler,yes
+narcos-cavalcade,Narcos Cavalcade,yes
+naughty-boy-airboat,Naughty Boy Airboat,yes
+pfister-neon,Neon,no
+nepa,Nepa,no
+news-maverick,News Maverick,yes
+western-nightblade,Nightblade,yes
+nightlight-schafter,Nightlight Schafter,yes
+nimbe,Nimbe,no
+nimbus,Nimbus,yes
+nugget-boomazoom,Nugget Boomazoom,yes
+obsidian-sovereign,Obsidian Sovereign,yes
+ocean-pearl-cb69,Ocean Pearl CB69,yes
+old-glory-caracara,Old Glory Caracara,yes
+oubliette-coquette,Oubliette Coquette,yes
+outlaw,Outlaw,yes
+oxygen-zombie-bobber,Oxygen Zombie Bobber,yes
+p-996-lazer,P-996 Lazer,yes
+pacific-manchez,Pacific Manchez,yes
+mtl-packer,Packer,no
+paragon-r,Paragon,yes
+parkland-71,Parkland '71,yes
+party-girl-penumbra,Party Girl Penumbra,yes
+partytime-caddy,Partytime Caddy,yes
+patriot-92,Patriot '92,no
+peacock-sovereign,Peacock Sovereign,yes
+maibatsu-penumbra,Penumbra,yes
+penumbra-paul-walker-tribute,Penumbra (Paul Walker Tribute),yes
+penumbra-ff-97,Penumbra FF '97,no
+peppermint-stanier,Peppermint Stanier,yes
+phantom-1776,Phantom 1776,yes
+phantom-custom-81,Phantom Custom '81,no
+pharaoh-sanchez,Pharaoh Sanchez,yes
+phoenix-77,Phoenix '77,no
+picador-72,Picador '72,yes
+pink-champagne-caddy,Pink Champagne Caddy,yes
+pink-gin-tulip,Pink Gin Tulip,yes
+pink-licorice-astron,Pink Licorice Astron,yes
+pink-sunset-baller,Pink Sunset Baller,yes
+pixel-elegy,Pixel Elegy,yes
+pmp-700,PMP 700,yes
+police-buzzard,Police Buzzard,no
+police-ghost-stanier-le,Police Ghost (Stanier LE),no
+buckingham-police-maverick,Police Maverick,yes
+brute-police-riot,Police Riot,no
+pontoon,Pontoon,yes
+pop-art-cypher,Pop Art Cypher,yes
+preachers-moocher,Preacher's Moocher,yes
+preziosa-cheetah,Preziosa Cheetah,yes
+albany-primo,Primo,yes
+princess-jubilee,Princess Jubilee,yes
+pumper,Pumper,no
+punk-putter-caddy,Punk Putter Caddy,yes
+purple-drank-emerus,Purple Drank Emerus,yes
+pussycat-mammatus,Pussycat Mammatus,yes
+queen-bee-paragon,Queen Bee Paragon,yes
+ragno,Ragno,no
+coil-raiden,Raiden,no
+rainbow-ripple-l20s,Rainbow Ripple L20S,yes
+rampant-stallion,Rampant Stallion,yes
+rancher-86,Rancher '86,no
+rauls-coquette-classic,Raul's Coquette Classic,yes
+rauls-tempesta,Raul's Tempesta,yes
+rebel-84,Rebel '84,yes
+rebla-gts,Rebla GTS,no
+reclaimer,Reclaimer,yes
+reclaimer-70,Reclaimer '70,no
+red-apple-orchard-rancher,Red Apple Orchard Rancher,yes
+red-hot-hustler,Red Hot Hustler,yes
+red-queen-dubsta,Red Queen Dubsta,yes
+rental-bus,Rental Bus,no
+revenant-gauntlet,Revenant Gauntlet,yes
+revival-kit-car,Revival Kit Car,yes
+revolutionary-azure,Revolutionary Azure,yes
+rhino-tank,Rhino Tank,no
+rhode,Rhode,yes
+rhode-police,Rhode Police,yes
+riata,Riata,yes
+riata-70,Riata '70,no
+ridgway,Ridgway,yes
+ripley,Ripley,yes
+rocket-slamvan,Rocket Slamvan,yes
+royal-ruby-emerus,Royal Ruby Emerus,yes
+royal-sanchez,Royal Sanchez,yes
+jobuilt-rubble,Rubble,no
+rudolph-tao,Rudolph Tao,yes
+imponte-ruiner,Ruiner '82,yes
+bravado-rumpo,Rumpo,yes
+s23-ccs,S23 CCS,no
+sals-chino,Sal's Chino,yes
+maibatsu-sanchez,Sanchez,yes
+sandblasted-cliffhanger,Sandblasted Cliffhanger,yes
+vapid-sandking-xl,Sandking XL,yes
+sandking-xt,Sandking XT,no
+schafter-s,Schafter S,no
+benefactor-schafter-v12,Schafter V12,yes
+schutzen,Schutzen,yes
+scorcher,Scorcher,yes
+sea-cab,Sea Cab,no
+sea-enchantress,Sea Enchantress,no
+sea-sparrow,Sea Sparrow,yes
+seafoam-picador,Seafoam Picador,yes
+searing-zombie-bobber,Searing Zombie Bobber,yes
+seashell-boomazoom,Seashell Boomazoom,yes
+seaspray-emerus,Seaspray Emerus,yes
+sedna,Sedna,no
+sentinel-85,Sentinel '85,no
+sfb-1000,SFB 1000,yes
+buckingham-shamal,Shamal,yes
+sea-ray-350-sundancer,Shasa,no
+shes-all-that-blista,She's All That Blista,yes
+ford-transit-cargo-4th-gen,Shifter,yes
+shining-sea-squalo,Shining Sea Squalo,yes
+shrimp-and-save-shifter,Shrimp and Save Shifter,yes
+ford-transit-4th-gen,Shuttle,no
+silver-bullet-mallard,Silver Bullet Mallard,yes
+slamvan-56,Slamvan '56,yes
+sludge-wraith-injection,Sludge Wraith Injection,yes
+smokescreen-carbon-rs,Smokescreen Carbon RS,yes
+smuggler-caracara,Smuggler Caracara,yes
+smush-ganado,Smush! Ganado,yes
+soaring-phoenix,Soaring Phoenix,yes
+sojourn,Sojourn,no
+sojourn-taxi,Sojourn Taxi,no
+western-sovereign,Sovereign 107,no
+sovereign-107,Sovereign 107 Police,no
+spec-ops-boomazoom,Spec Ops Boomazoom,yes
+speeder-700-gt,Speeder 700 GT,no
+vapid-speedo,Speedo,yes
+speedy-boomazoom,Speedy Boomazoom,yes
+spiderweb-coquette,Spiderweb Coquette,yes
+splattered-vitello,Splattered Vitello,yes
+springtime-sungrazer,Springtime Sungrazer,yes
+spritz,Spritz,no
+shitzu-squalo,Squalo,yes
+stallion-68,Stallion '68,no
+oceanic,Stanier '55,yes
+stanier-98,Stanier '98,yes
+stanier-g2,Stanier G2,yes
+stanier-g2-police-cruiser,Stanier G2 Police Cruiser,yes
+stanier-g2-taxi,Stanier G2 Taxi,no
+status-rsx,Status RSX,yes
+stockade-99,Stockade '99,no
+stockade-police-99,Stockade Police '99,yes
+stolen-valor-300-h,Stolen Valor 300-H,yes
+streamer-216-c,Streamer 216-C,no
+street-art-squalo,Street Art Squalo,yes
+street-blazer,Street Blazer,yes
+sugoi,Sugoi,no
+karin-sultan,Sultan,yes
+sungrazer-61,Sungrazer '61,no
+sunrise-emperor,Sunrise Emperor,yes
+sunset-sanchez,Sunset Sanchez,yes
+buckingham-supervolito,SuperVolito,yes
+survivor-riata,Survivor Riata,yes
+swamp-blaster,Swamp Blaster,no
+swampy-sals-caddy,Swampy Sal's Caddy,yes
+sweet-land-caddy,Sweet Land Caddy,yes
+swift,Swift,no
+taco-van,Taco Van,yes
+tactical-caddy,Tactical Caddy,yes
+tailgater-s,Tailgater S,no
+tao,Tao,yes
+tap-tap-walton,Tap-Tap Walton,yes
+pegassi-tempesta,Tempesta,yes
+teniente-manana,Teniente Manana,yes
+th42-telehandler,TH42 Telehandler,yes
+thicc-esskey,Thicc Esskey,yes
+third-eye-youga,Third Eye Youga,yes
+thirsty-grouse,Thirsty Grouse,yes
+truffade-thrax,Thrax,yes
+torlan,Torlan,yes
+tormentor-street-blazer,Tormentor Street Blazer,yes
+toros,Toros,yes
+vapid-tow-truck-large,Tow Truck,no
+transgressor-67,Transgressor '67,no
+transient,Transient,no
+trash-rebel,Trash Rebel,yes
+trippin-picador,Trippin' Picador,yes
+tropic-dawn-youga,Tropic Dawn Youga,yes
+tropical-manchez,Tropical Manchez,yes
+trotter-95,Trotter '95,no
+truth-and-justice-caracara,Truth & Justice Caracara,yes
+truther-burrito,Truther Burrito,yes
+tsunami-zorrusso,Tsunami Zorrusso,yes
+tulip-72,Tulip '72,yes
+tulip-m-100-78,Tulip M-100 '78,yes
+turbo-ruiner,Turbo Ruiner,yes
+twinstripe-vigero,Twinstripe Vigero,yes
+typhoon-squalo,Typhoon Squalo,yes
+v-str,V-STR,no
+valiant-tempesta,Valiant Tempesta (Police),no
+buckingham-valkyrie,Valkyrie,no
+vamos-74,Vamos '74,yes
+vanessas-growler,Vanessa's Growler,yes
+vcia-metromule,VCIA Metromule,yes
+vectre,Vectre,no
+venomous-marshall,Venomous Marshall,yes
+venturas-blvd-elegy-90,Venturas BLVD Elegy '90,yes
+verdant-buccaneer,Verdant Buccaneer,yes
+verus,Verus,yes
+verus-lifeguard,Verus Lifeguard,yes
+vice-vinyl-coquette,Vice Vinyl Coquette,yes
+vigero-zx-convertible,Vigero ZX Convertible,no
+vitello,Vitello,yes
+vivanite,Vivanite,no
+vivanite-taxi,Vivanite Taxi,yes
+buckingham-volatus,Volatus,yes
+walton-81,Walton '81,no
+mtl-wastelander,Wastelander,no
+westbound-azure,Westbound Azure,yes
+will-o-the-wisp-airboat,Will O' The Wisp Airboat,yes
+enus-windsor-drop,Windsor Drop,no
+woodland-85,Woodland '85,no
+wymans-dominator-buggy,Wyman's Dominator Buggy,yes
+xls,XLS,no
+yagos-elegy,Yago's Elegy,yes
+yakuruna,Yakuruna,no
+yankee-80,Yankee '80,yes
+yesteryear-boomazoom,Yesteryear Boomazoom,yes
+yosemite-67,Yosemite '67,yes
+yosemite-1500,Yosemite 1500,no
+youga-74,Youga '74,yes
+youga-xl-79,Youga XL '79,yes
+zombie-bobber,Zombie Bobber,yes
+zorrusso,Zorrusso,yes
